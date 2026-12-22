@@ -1,2 +1,2 @@
 # robloxoffline
-credit to AsyncFinn for the rook that shows you,i made it playable
+credit to AsyncFinn for the orignal rook,i made it playable
